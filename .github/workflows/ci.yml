@@ -63,7 +63,7 @@ jobs:
   # following `&&` list, a heredoc body read as code — and each one used to
   # cost a 45-90 minute image build to discover.
   dockerfile-runs:
-    name: Dockerfile RUN bodies
+    name: Scripts tests + Dockerfile RUN bodies
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
