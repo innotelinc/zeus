@@ -57,11 +57,11 @@ jobs:
             --source pbx/asterisk/extensions_custom.conf --owner zeus \
             --append from-internal-custom --check
 
-  # Every RUN body, parsed by the shell BuildKit would actually run it with.
-  # These break in ways that are invisible on the page — a continuation that
-  # drops a newline where one was needed, a function chained into the
-  # following `&&` list, a heredoc body read as code — and each one used to
-  # cost a 45-90 minute image build to discover.
+  # The whole scripts/tests suite, then every RUN body parsed by the shell
+  # BuildKit would actually run it with. These break in ways that are invisible
+  # on the page — a continuation that drops a newline where one was needed, a
+  # function chained into the following `&&` list, a heredoc body read as code —
+  # and each one used to cost a 45-90 minute image build to discover.
   dockerfile-runs:
     name: Scripts tests + Dockerfile RUN bodies
     runs-on: ubuntu-latest
